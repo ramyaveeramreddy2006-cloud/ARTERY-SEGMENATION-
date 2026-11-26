@@ -2,7 +2,7 @@
 
 The public repository shown in the project screenshot is:
 
-    https://github.com/ramyaveeramreddy2006-cloud/ARTERY-SEGMENTATION-.git
+    https://github.com/ramyaveeramreddy2006-cloud/ARTERY-SEGMENATION-.git
 
 ## What this project keeps out of Git
 
@@ -31,12 +31,12 @@ Review the files before staging. Verify that .env, *.zip, dataset/images, datase
 
 Connect the screenshot repository and push:
 
-    git remote add origin https://github.com/ramyaveeramreddy2006-cloud/ARTERY-SEGMENTATION-.git
+    git remote add origin https://github.com/ramyaveeramreddy2006-cloud/ARTERY-SEGMENATION-.git
     git push -u origin main
 
 If origin already exists, update it rather than adding another remote:
 
-    git remote set-url origin https://github.com/ramyaveeramreddy2006-cloud/ARTERY-SEGMENTATION-.git
+    git remote set-url origin https://github.com/ramyaveeramreddy2006-cloud/ARTERY-SEGMENATION-.git
 
 Git Credential Manager may open a browser for GitHub sign-in. Never paste a GitHub password or token into chat or commit it to a file.
 
